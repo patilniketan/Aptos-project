@@ -6,6 +6,8 @@ Users can **stake AptosCoins** on notes to vouch for their quality, ensuring a d
 The contract currently provides two core functions:  
 - `upload_notes` → Upload notes with a watermark.  
 - `stake_for_quality` → Stake AptosCoins to endorse the quality of uploaded notes.  
+project address https://explorer.aptoslabs.com/txn/0x472ade818bc7483c5bd6acc148fbf035e8f2c62219d6b93e5108a55e67387261?network=devnet
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/eccf17d4-07a7-44e5-9328-8e55afae9f50" />
 
 ---
 
